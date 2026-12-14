@@ -1,0 +1,77 @@
+﻿section,item,series,value,unit,colour,note
+line_graph,Month 0,Do nothing,302000,GBP owed,#d03b3b,estimate
+line_graph,Month 1,Do nothing,350000,GBP owed,#d03b3b,estimate
+line_graph,Month 2,Do nothing,398000,GBP owed,#d03b3b,estimate
+line_graph,Month 3,Do nothing,446000,GBP owed,#d03b3b,estimate
+line_graph,Month 4,Do nothing,494000,GBP owed,#d03b3b,estimate
+line_graph,Month 5,Do nothing,542000,GBP owed,#d03b3b,estimate
+line_graph,Month 6,Do nothing,590000,GBP owed,#d03b3b,estimate
+line_graph,Month 7,Do nothing,638000,GBP owed,#d03b3b,estimate
+line_graph,Month 8,Do nothing,686000,GBP owed,#d03b3b,estimate
+line_graph,Month 9,Do nothing,734000,GBP owed,#d03b3b,estimate
+line_graph,Month 10,Do nothing,782000,GBP owed,#d03b3b,estimate
+line_graph,Month 11,Do nothing,830000,GBP owed,#d03b3b,estimate
+line_graph,Month 12,Do nothing,878000,GBP owed,#d03b3b,estimate
+line_graph,Month 0,Partial recovery,302000,GBP owed,#fab219,estimate
+line_graph,Month 1,Partial recovery,300000,GBP owed,#fab219,estimate
+line_graph,Month 2,Partial recovery,290500,GBP owed,#fab219,estimate
+line_graph,Month 3,Partial recovery,278500,GBP owed,#fab219,estimate
+line_graph,Month 4,Partial recovery,269000,GBP owed,#fab219,estimate
+line_graph,Month 5,Partial recovery,262000,GBP owed,#fab219,estimate
+line_graph,Month 6,Partial recovery,255000,GBP owed,#fab219,estimate
+line_graph,Month 7,Partial recovery,250500,GBP owed,#fab219,estimate
+line_graph,Month 8,Partial recovery,247500,GBP owed,#fab219,estimate
+line_graph,Month 9,Partial recovery,245500,GBP owed,#fab219,estimate
+line_graph,Month 10,Partial recovery,244500,GBP owed,#fab219,estimate
+line_graph,Month 11,Partial recovery,245000,GBP owed,#fab219,estimate
+line_graph,Month 12,Partial recovery,247000,GBP owed,#fab219,estimate
+line_graph,Month 0,Full plan,302000,GBP owed,#0ca30c,estimate
+line_graph,Month 1,Full plan,282000,GBP owed,#0ca30c,estimate
+line_graph,Month 2,Full plan,247000,GBP owed,#0ca30c,estimate
+line_graph,Month 3,Full plan,207000,GBP owed,#0ca30c,estimate
+line_graph,Month 4,Full plan,172000,GBP owed,#0ca30c,estimate
+line_graph,Month 5,Full plan,142000,GBP owed,#0ca30c,estimate
+line_graph,Month 6,Full plan,112000,GBP owed,#0ca30c,estimate
+line_graph,Month 7,Full plan,87000,GBP owed,#0ca30c,estimate
+line_graph,Month 8,Full plan,65000,GBP owed,#0ca30c,estimate
+line_graph,Month 9,Full plan,45000,GBP owed,#0ca30c,estimate
+line_graph,Month 10,Full plan,27000,GBP owed,#0ca30c,estimate
+line_graph,Month 11,Full plan,12000,GBP owed,#0ca30c,estimate
+line_graph,Month 12,Full plan,0,GBP owed,#0ca30c,estimate
+repayment_schedule,Month 1,Full plan,20000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 2,Full plan,35000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 3,Full plan,40000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 4,Full plan,35000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 5,Full plan,30000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 6,Full plan,30000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 7,Full plan,25000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 8,Full plan,22000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 9,Full plan,20000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 10,Full plan,18000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 11,Full plan,15000,GBP paid,#0ca30c,estimate
+repayment_schedule,Month 12,Full plan,12000,GBP paid,#0ca30c,estimate
+pie_chart,Collect debts,Funding source,35,percent,#2a78d6,GBP 105700
+pie_chart,Sell idle assets,Funding source,20,percent,#1baf7a,GBP 60400
+pie_chart,Cut costs,Funding source,20,percent,#eda100,GBP 60400
+pie_chart,New sales,Funding source,15,percent,#008300,GBP 45300
+pie_chart,Investor or loan,Funding source,10,percent,#4a3aa7,GBP 30200
+histogram,1 month(s) unpaid,Lower risk,2,staff,#0ca30c,GBP 4000 owed
+histogram,2 month(s) unpaid,Lower risk,5,staff,#0ca30c,GBP 20000 owed
+histogram,3 month(s) unpaid,High risk,9,staff,#fab219,GBP 54000 owed
+histogram,4 month(s) unpaid,High risk,12,staff,#fab219,GBP 96000 owed
+histogram,5 month(s) unpaid,Critical risk,8,staff,#d03b3b,GBP 80000 owed
+histogram,6 month(s) unpaid,Critical risk,4,staff,#d03b3b,GBP 48000 owed
+process_level,Level 1: Stabilise,Count cash and list what each person is owed,,,,Weeks 0-2; owner: Directors; success: Every staff member has a written statement of what they are owed
+process_level,Level 1: Stabilise,Take insolvency and employment law advice,,,,Weeks 0-2; owner: Directors; success: Every staff member has a written statement of what they are owed
+process_level,Level 1: Stabilise,Tell staff the truth in writing,,,,Weeks 0-2; owner: Directors; success: Every staff member has a written statement of what they are owed
+process_level,Level 1: Stabilise,Do not promise unfunded payments,,,,Weeks 0-2; owner: Directors; success: Every staff member has a written statement of what they are owed
+process_level,Level 2: Secure cash,Chase overdue invoices,,,,Weeks 2-6; owner: Finance; success: Current payroll met and first arrears payment dated
+process_level,Level 2: Secure cash,Sell idle assets and pause non-essential spending,,,,Weeks 2-6; owner: Finance; success: Current payroll met and first arrears payment dated
+process_level,Level 2: Secure cash,Prepare 13-week cash flow forecast,,,,Weeks 2-6; owner: Finance; success: Current payroll met and first arrears payment dated
+process_level,Level 2: Secure cash,"Talk to lenders, suppliers and investors",,,,Weeks 2-6; owner: Finance; success: Current payroll met and first arrears payment dated
+process_level,Level 3: Repay and retain,Pay current salaries first then arrears on schedule,,,,Months 2-6; owner: Management and HR; success: Repayments on schedule and resignations falling
+process_level,Level 3: Repay and retain,Agree flexible hours only with written consent,,,,Months 2-6; owner: Management and HR; success: Repayments on schedule and resignations falling
+process_level,Level 3: Repay and retain,Hold fortnightly staff meetings and name a hardship contact,,,,Months 2-6; owner: Management and HR; success: Repayments on schedule and resignations falling
+process_level,Level 4: Recover or close,Grow profitable lines and drop loss-making ones,,,,"Months 6-12; owner: Board; success: No arrears by month 12, or a responsible wind-down"
+process_level,Level 4: Recover or close,Clear arrears and build one month payroll reserve,,,,"Months 6-12; owner: Board; success: No arrears by month 12, or a responsible wind-down"
+process_level,Level 4: Recover or close,"If closing, appoint a licensed insolvency practitioner",,,,"Months 6-12; owner: Board; success: No arrears by month 12, or a responsible wind-down"
